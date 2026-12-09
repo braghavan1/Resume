@@ -1,0 +1,725 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 2
+/Kids [ 3 0 R 9 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 12 0 R ]
+>>
+endobj
+4 0 obj
+<<
+/Length 10029
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+BT
+/F1 7.4 Tf
+8.88 TL
+ET
+0.392157 0.439216 0.470588 rg
+BT
+1 0 0 1 261.5073 20.16 Tm
+(Balaji Raghavan   \174   1) Tj
+T*
+ET
+Q
+q
+1 0 0 1 50.64 780.3298 cm
+q
+0.090196 0.196078 0.301961 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 19 Tf
+21 TL
+(Balaji Raghavan) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 768.0298 cm
+q
+BT
+1 0 0 1 0 2.1 Tm
+11.3 TL
+/F2 9.2 Tf
+0.145098 0.188235 0.231373 rg
+(SOLUTION ARCHITECT \174 APPLIED AI\054 GENAI \046 ENTERPRISE PLATFORMS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 754.7298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 0 2.1 Tm
+/F1 9.2 Tf
+11.3 TL
+(Bengaluru\054 India \174 \05391 80560 40561 \174 balaji\056raghavan\056mdu\100gmail\056com) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 741.4298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 0 2.1 Tm
+/F1 9.2 Tf
+11.3 TL
+(https\072\057\057braghavan1\056github\056io\057Resume \174 linkedin\056com\057in\057balaji\055raghavan) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 725.6298 cm
+q
+0.031373 0.486275 0.513725 rg
+BT
+1 0 0 1 0 1.8 Tm
+/F2 10 Tf
+11.8 TL
+(PROFESSIONAL SUMMARY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 722.2298 cm
+q
+0.4 w
+1 J
+0.658824 0.780392 0.788235 RG
+n
+0 0 m
+493.9956 0 l
+S
+Q
+Q
+q
+1 0 0 1 50.64 641.1298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 0 69.9 Tm
+/F1 9.2 Tf
+11.3 TL
+(Solution Architect with 18\053 years of technology experience across healthcare\054 enterprise software licensing and digital) Tj
+T*
+(payments\056 Designs API\055led\054 event\055driven and microservices platforms\054 translating business requirements into) Tj
+T*
+(architecture\054 integration designs and delivery plans\056 Has integrated GenAI capabilities into Java microservices and brings) Tj
+T*
+(hands\055on engineering experience with Java\054 Python\054 SQL and AWS\054 alongside applied AI skills including Spring AI\054) Tj
+T*
+(LangChain\054 Vertex AI\054 retrieval\055augmented generation \050RAG\051\054 prompt engineering and intelligent automation\056) Tj
+T*
+(Experienced facilitating architecture reviews\054 coordinating cross\055functional delivery\054 and supporting security\054 compliance) Tj
+T*
+(and release readiness\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 625.3298 cm
+q
+0.031373 0.486275 0.513725 rg
+BT
+1 0 0 1 0 1.8 Tm
+/F2 10 Tf
+11.8 TL
+(TECHNICAL SKILLS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 621.9298 cm
+q
+0.4 w
+1 J
+0.658824 0.780392 0.788235 RG
+n
+0 0 m
+493.9956 0 l
+S
+Q
+Q
+q
+1 0 0 1 50.64 586.0298 cm
+q
+BT
+1 0 0 1 0 24.7 Tm
+11.3 TL
+/F2 9.2 Tf
+0.145098 0.188235 0.231373 rg
+(Generative AI and applied AI\072 ) Tj
+/F1 9.2 Tf
+(Generative AI\054 LLM concepts\054 retrieval\055augmented generation \050RAG\051\054 prompt) Tj
+T*
+(engineering\054 Spring AI\054 LangChain\054 Vertex AI\054 ChatGPT\054 Microsoft Copilot\054 GitHub Copilot\054 intelligent automation\054 deep) Tj
+T*
+(learning) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 572.7298 cm
+q
+BT
+1 0 0 1 0 2.1 Tm
+11.3 TL
+/F2 9.2 Tf
+0.145098 0.188235 0.231373 rg
+(Programming and data\072 ) Tj
+/F1 9.2 Tf
+(Python\054 Java 21\054 Spring Boot\054 SQL\054 PostgreSQL\054 C\053\053\054 C\054 \056NET\054 JavaScript\054 React\054 Next\056js) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 548.1298 cm
+q
+BT
+1 0 0 1 0 13.4 Tm
+11.3 TL
+/F2 9.2 Tf
+0.145098 0.188235 0.231373 rg
+(Architecture and integration\072 ) Tj
+/F1 9.2 Tf
+(Microservices\054 REST APIs\054 event\055driven architecture\054 service\055oriented architecture\054) Tj
+T*
+(OAuth 2\0560\054 Apigee\054 Kafka\054 RabbitMQ\054 SAP\057EMO integration) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 523.5298 cm
+q
+BT
+1 0 0 1 0 13.4 Tm
+11.3 TL
+/F2 9.2 Tf
+0.145098 0.188235 0.231373 rg
+(Cloud and engineering\072 ) Tj
+/F1 9.2 Tf
+(AWS\054 Docker\054 Kubernetes\054 Jenkins\054 SonarQube\054 automated testing\054 API specifications\054) Tj
+T*
+(sequence diagrams) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 498.9298 cm
+q
+BT
+1 0 0 1 0 13.4 Tm
+11.3 TL
+/F2 9.2 Tf
+0.145098 0.188235 0.231373 rg
+(Enterprise domains\072 ) Tj
+/F1 9.2 Tf
+(Software licensing\054 entitlement lifecycle\054 license key generation\054 Sentinel EMS\057LDK\054 healthcare) Tj
+T*
+(technology\054 digital payments) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 483.1298 cm
+q
+0.031373 0.486275 0.513725 rg
+BT
+1 0 0 1 0 1.8 Tm
+/F2 10 Tf
+11.8 TL
+(SELECTED AI ENGINEERING EXPERIENCE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 479.7298 cm
+q
+0.4 w
+1 J
+0.658824 0.780392 0.788235 RG
+n
+0 0 m
+493.9956 0 l
+S
+Q
+Q
+q
+1 0 0 1 50.64 467.2298 cm
+q
+0.090196 0.196078 0.301961 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F2 9 Tf
+10.5 TL
+(GenAI integration in Java microservices) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 443.6298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Designed and built a retrieval\055augmented generation \050RAG\051 microservice using Java 21\054 Spring Boot\054 and Spring AI\056) Tj
+T*
+8 0 Td
+(Handled LLM orchestration\054 prompt engineering\054 and LLM API integration with enterprise data pipelines\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 418.8298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Designed a chunking strategy for complex regulatory tables and implemented Spring AI orchestration) Tj
+T*
+8 0 Td
+(using ChatClient and QuestionAnswerAdvisor\056 Built parsers for structured JSON output\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 394.0298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Established prompt\055testing and data\055privacy guardrails\073 mentored three developers on integrating AI frameworks into) Tj
+T*
+8 0 Td
+(Spring Boot workflows\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 369.2298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Predicate\055device comparison\072 Spring AI\057RAG workflow uses hybrid semantic search across historical 510\050k\051 records) Tj
+T*
+8 0 Td
+(and internal engineering specifications to compare hardware\054 software versions\054 and biocompatibility evidence\056) Tj
+T*
+(Produces structured comparison tables and flags technical differences for bench testing\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 333.1298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Post\055market incident triage\072 Event\055driven Spring AI\057RAG microservice ingests machine telemetry and service tickets\054) Tj
+T*
+8 0 Td
+(compares failure modes with the device risk management file\054 and triggers compliance alerts when incidents meet a) Tj
+T*
+(reporting threshold\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 306.0298 cm
+q
+0.031373 0.486275 0.513725 rg
+BT
+1 0 0 1 0 1.8 Tm
+/F2 10 Tf
+11.8 TL
+(PROFESSIONAL EXPERIENCE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 302.6298 cm
+q
+0.4 w
+1 J
+0.658824 0.780392 0.788235 RG
+n
+0 0 m
+493.9956 0 l
+S
+Q
+Q
+q
+1 0 0 1 50.64 288.6298 cm
+q
+0.090196 0.196078 0.301961 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 9.4 Tf
+11 TL
+(Solution Architecture\054 Enterprise Licensing) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 278.6298 cm
+q
+0.031373 0.486275 0.513725 rg
+BT
+1 0 0 1 0 1.4 Tm
+/F3 8.6 Tf
+10 TL
+(Philips Private Limited\054 Bengaluru\054 India \174 Aug 2021 \226 Present) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 254.0298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Combine IT Platform Analyst responsibilities with hands\055on individual\055contributor work on the initial licensing platform) Tj
+T*
+8 0 Td
+(pilot\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 229.2298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Design licensing integrations across SAP\057EMO\054 Apigee\054 Boomi\054 Kafka\054 Sentinel EMS\057LDK and the licensing portal\073) Tj
+T*
+8 0 Td
+(support architecture reviews and monthly TGL releases\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 204.4298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Define platform designs using Java 21 microservices\054 PostgreSQL and Docker containers across Windows and Linux) Tj
+T*
+8 0 Td
+(environments\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 179.6298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Use AI\055assisted engineering tools to draft sequence diagrams\054 develop code\054 and prepare API specifications and test) Tj
+T*
+8 0 Td
+(scenarios for review\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 154.8298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Review SonarQube test coverage and third\055party library vulnerabilities in the AWS delivery pipeline\073 use GitHub Copilot) Tj
+T*
+8 0 Td
+(to assist code validation\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 130.0298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Coordinate compliance evidence\054 IT general controls\054 business\055impact analysis and cutover planning with) Tj
+T*
+8 0 Td
+(cross\055functional stakeholders\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 117.3298 cm
+q
+0.090196 0.196078 0.301961 rg
+BT
+1 0 0 1 0 1.5 Tm
+/F2 9 Tf
+10.5 TL
+(Selected licensing initiatives) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 93.7298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 License Key Generator\072 Designed licensing changes that addressed revenue leakage from a legacy application\056) Tj
+T*
+8 0 Td
+(Contributed to a shared integration between Sentinel EMS and legacy key generators built with C\053\053\054 \056NET and C\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 68.9298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Entitlement modernisation\072 Defined SAP\055initiated CVI upgrade and extension flows\054 portal\055based upgrades and bulk) Tj
+T*
+8 0 Td
+(processing\073 contributed to legacy\055to\055LDK migration for IGT and DXR imaging portfolios\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 50.64 44.1298 cm
+q
+0.145098 0.188235 0.231373 rg
+BT
+1 0 0 1 11 13.4 Tm
+/F1 9.2 Tf
+11.3 TL
+-8 0 Td
+(\055 Philips Native Licensing \050PNL\051\072 Designed an event\055driven workflow that validated SAP JSON payloads against) Tj
+T*
+8 0 Td
+(business\055unit rules\054 classified requests as Create\054 Update\054 or Upgrade\054 and routed them to Sentinel or PNL\056) Tj
+T*
+(Supported Sentinel bulk imports and exports in the SaaS replacement initiative\056) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1511
+>>
+stream
+Gau`SgN):5&:Ml+oODJ<1qq_o4E5AL83nAcg"D.n#U?Q/[`lm7#Z^KdgTlAq.TpD.P1lWqaL[r15(-Tm_8)+7rPf^?D[p-W9JA&cYJ>79"7m+Xo8C@9p*7;#["<f2_1%3m*QrPQ+HHH]@I"jbNlnb9A*sl34Hm:0DhDU4S2ARMZ:@i>cXB;p$%8HJ!.NqZq?6D:R/a%m^;Y.()n6+B*:SRjENMud?u_,B[V=cn`!JQLGCd9V[G5Cbj-KoF`%P1-QptXioje2l@<XUJL,0,8S;+@YGgd2LNdh@c8'E=\%W$.%o`am4ABP#5#6qb*[t/,&0`1f8<9l>Z3]?5E>RrnF6n`KH>Gmr0*Q.6:6h/4d"!G&?RP.e+*N\SVd4rng\;1H_9,P!O_'I6-S-U074C$:aWl\$)*6MJ+mF4sKA;F;Q0e+SQ.=5TgefaN??ZT8TTZ>!>VPPhJ0GI/TOT:SI+[o'HmOZP61#69a17Q)5r[B?ka#1(gbW5sHWkk<[73@rk!Nq9NZhD>A2;iY.PNGNJCr:cdYVb7A,qu$[gdka*89rEI_8R<J*m;3(nc>?s5fF@:AX^%87H5Jo@T8U*T9n*`#T%""bB)3#hCfXLNGi#TaQ"?Z+MIK'4XtJZHp&<oJ.^s2YZN')Q-=qs1RtN/0CY4+F$uZ6R@!4B-J_QGm=N<%rXufk@0+P6/i.@_'"2$k&8gZXbp7#oY2p5Thg618e*PjE?V@C"dEMlD8eoZ@Tl&"]fGh_P[YQgJP71D#,E=T]]?5$`LQ[$^lD6I.99j/?5)L(IqcHWD[(@&(=iqhRglZ5EIEc$G3&UG[9g[k[atG+#PjYD*D*^Bp6;[ZGFP!J*QulB"F:m8,.G+XGo3L@'>gcV,@qXK56pa>d1kk6hPP?4OcuFO`;h5"Vi$ha+/\hO+kY=o:VcHsYjM_V710&^c10EbiA4?#NitS7knJ-h)Wh:&2<@8u_Qt@o;<Dfls1[4bj@DWk&RB*tLV`ZMcc9%1??`>Wr1^V,>X[/ZjLJ8'0Es08%/P.aQ3>k%qr!rS6guNg+h-Ee=rOYiWR$N=eENb[Q@k[V(q)=bXgVITHH<3[adX*!1*Fpc#.B5$N0:LM]%\PfV]@QZSkKb`iXU,P5]$pA)C79"mii(%='H[jnp-!<ojl.>4UQZFY/dNOXW1Zl!24aKCr7qe):@Us+]gJ3S'aL1hTc=7Y*d+;hNV2J&D!3iSo.?.h<.s@)ebnT\\q0aN,lH1#lel!^4!.48TR/JFl"kAT7M0gU,8c)`KVQY2*8\mY*9d[KR#ehs\m@Ygj5sudm3?UiJ'HRp,-M5M^F-r+`^W;/3pIYRUU'D8W0^&U?@jr.&rq?+7E,C,E4'IqDAemVfK)a0EDPWf%d4-+bNXg[.5Z[]/9Qa8V*o,$U-("XHG*i]PplbR][&"=k@j1VQnp:D.&Fgi'Pf9`hOp@^EicVAVRPiJHdn<AV=aq]eDI#GHK`L2iC_9e+4Z(Kp.5?bR:E5?1A2+q>l5%MVkLg~>
+endstream
+endobj
+11 0 obj
+<<
+/Author (Balaji Raghavan)
+/CreationDate (D\07220261209193905\05305\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261209193905\05305\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Balaji Raghavan \055 AI Solution Architect Resume)
+/Trapped /False
+>>
+endobj
+12 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 50.64 741.6254 200.9864 750.8254 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057braghavan1\056github\056io\057Resume)
+>>
+/P 3 0 R
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000148 00000 n 
+0000000366 00000 n 
+0000010448 00000 n 
+0000010499 00000 n 
+0000010606 00000 n 
+0000010718 00000 n 
+0000010833 00000 n 
+0000011033 00000 n 
+0000012637 00000 n 
+0000012992 00000 n 
+trailer
+<<
+/Size 13
+/Root 1 0 R
+/Info 11 0 R
+/ID [ <81b86f1bd929c0437620fc98a0bd25e2> <81b86f1bd929c0437620fc98a0bd25e2> ]
+>>
+startxref
+13204
+%%EOF
